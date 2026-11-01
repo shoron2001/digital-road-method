@@ -1,4 +1,4 @@
-### Shamsun Nahar Global Computational Linguistics Architecture (SN-GCLA)
+### Shamsun Nahar Global Computational Linguistics Architecture (SN-GCLA)⚙️
 
 ### Core Framework: The Digital Road Method
 
@@ -76,7 +76,7 @@ For licensing procurement, API sandbox access, or to schedule a 10-minute techni
   * **✅ Secretary of Student Affairs**, Central Law College, Dhaka, Bangladesh
 
 * **📊 Organization:** Shamsun Nahar Global Computational Linguistics Architecture (SN-GCLA)
-* **🌍 Location:** Dhaka, Bangladesh
+* **🌍 Location:** Fulbaria, Mymensingh, Dhaka, Bangladesh
 * **📧 Official Communications:** shoronhasan74@gmail.com
 * **📱 Direct Line:** +8801711759373
 
