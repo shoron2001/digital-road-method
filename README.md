@@ -21,6 +21,7 @@ The engine consists of three decoupled, high-performance mathematical modules:
 Add to Core Modules Section:
 4. section4_matrix_simulation.py: Implements the Core Cryptographic Defense Engine as defined in Section 4.4. This module executes objective syntax validation loops to eliminate subjective overfitting.
 5. **hybrid_crypto_validator.py**: Combines industry-standard SHA-256 collision resistance with the Section 4 Modulo-9 Invariant Matrix Checksum Engine to create a hybrid defense-in-depth model against advanced data-tampering attacks.
+6. **llm_hallucination_auditor.py:** Implements the Hybrid Modulo-9 Coordinate and SHA-256 Integrity Auditor as defined in Section 9.2. This module acts as a deterministic post-generation wrapper within RAG workflows to detect factual drift and block ungrounded LLM hallucinations.
 
 ### 📚 Global Academic Papers & Registries
 
