@@ -13,7 +13,7 @@ This architecture is optimized for **Legal-Tech (Jurimetrics)**, **Reg-Tech**, a
 
 ### 🛠️ Repository Architecture & Core Modules
 
-The engine consists of three decoupled, high-performance mathematical modules: 
+The engine consists of six decoupled, high-performance mathematical modules: 
 
 1. **root_extractor.py**: Extracts the core structural linguistic tokens, semantic syntax elements, and foundational components from raw text sequences.
 2. **matrix_builder.py**: Maps the extracted syntax elements into a structured multi-dimensional coordinate matrix, applying **Modulo-9 reduction techniques** to convert text strings into dense mathematical arrays.
