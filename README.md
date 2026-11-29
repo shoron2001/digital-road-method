@@ -11,6 +11,13 @@ This architecture is optimized for **Legal-Tech (Jurimetrics)**, **Reg-Tech**, a
 * **Reduce Cloud Compute & Token Costs:** Compress massive textual systems into low-overhead meta-data footprints prior to API routing.
 * **Eliminate Hallucinations & Verify Integrity:** Perform real-time syntactic checksum validations to instantly spot document alteration or data distortion.
 
+* ## 🚀 Live API Sandbox & Interactive Documentation
+
+Our core computational engine is live and deployed for instant endpoint testing, structural parsing, and verification:
+
+* 🌐 **Interactive API Docs (Swagger UI):** [Launch Live API Sandbox](https://sngcla-digital-road-method.onrender.com/docs)
+* 🔗 **Direct API Base URL:** `https://sngcla-digital-road-method.onrender.com`
+
 ### 🛠️ Repository Architecture & Core Modules
 
 The engine consists of six decoupled, high-performance mathematical modules: 
