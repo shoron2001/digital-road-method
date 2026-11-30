@@ -59,19 +59,24 @@ This repository and its core modules are governed by **The Humanitarian Commerce
 For full legal terms, contractual conditions, and prescribed statutory penalties, please refer to **The Humanitarian Commerce License (HCL)** document in this repository.
 
 
-## 📰 Mainstream Media Coverage & Public Recognition 🇧🇩
+## 📰 Global & National Media Features
 
-Our independent research framework and architectural breakthrough ("The Digital Road Method") have been heavily featured and recognized across **9 major national, divisional, and local news platforms** in Bangladesh. These publications highlight our zero-funding, self-sustained model and the global registration of our preprints:
+Our computational framework, **The Digital Road Method**, and independent research contributions have been recognized and featured across international scientific media and leading national news outlets:
 
-* **📰 The World Post 24:** *"Mathematical Pathfinder in Intellectual Innovation: Young Researcher Mahmudul Hasan Shoron"* (Featured Full-Page Print & Digital — August 18, 2026)
-* **📰 Daily Dhaka Protidin:** *"Young Bangladeshi Researcher Mahmudul Hasan Shoron Shows a New Mathematical Pathway in Innovation"* (National Print Edition Feature)
-* **📰 Daily Swajon:** *"Surprise from Fulbaria's Researcher Shoron on the International Stage: The World Receives a Unique and New Research Method"* (Featured Headline — August 18, 2026)
-* **📰 Daily Brahmaputra Express:** *"Young Researcher Shoron from Fulbaria in the International Arena of Talent and Innovation"* (Print Feature — August 19, 2026)
-* **📰 TechZoom.TV:** *"A New Research Method by a Bangladeshi Researcher Without Any Institutional Grants"* (Leading Tech Portal Feature — August 15, 2026)
-* **📰 Ajker Paper:** *"Young Researcher Mahmudul Hasan Shoron on the Global Stage for Innovating a Mathematical Path"* (Digital Edition Feature — August 18, 2026)
-* **📰 Daily Crime BD 24:** *"Mathematical Pathfinder in Intellectual Innovation: Young Researcher Mahmudul Hasan Shoron"* (Online Portal Cover — August 17, 2026)
+### 🌍 International Scientific Media
+* **Asia Research News (Cambridge, UK):** [Independent Jurimetrics & Computational Linguistics Researcher Mahmudul Hasan Shoron](https://asiaresearchnews.com)
 
-*📝 Note: The remaining mainstream media publications and full archival press materials are securely archived alongside our public preprint repositories (SSRN & Zenodo) and are available upon request for institutional compliance and licensing audits.*
+### 🇧🇩 National & Regional Press Coverage (Bangladesh)
+> *Note: The following articles were originally published in Bengali across Bangladeshi national and regional media outlets. The headlines below are English translations for international readability; the original Bengali reports can be accessed directly via the links or found on Google by translating the headlines into Bengali.*
+
+* **Techzoom.TV:** [Bangladeshi Researcher Develops New Research Methodology Without Institutional Grants](https://techzoom.tv)
+* **Dhaka Protidin:** [Young Bangladeshi Researcher Mahmudul Hasan Shoron Shows a New Mathematical Path in Merit and Innovation](https://dhakaprotidin.com)
+* **Daily Desher Sangbad:** [Mahmudul Hasan Shoron: A Young Independent Researcher from Fulbaria, Mymensingh, Bangladesh](https://deshersangbad.com)
+* **Dainik Swajan:** [Overcoming Financial Constraints, Fulbaria Researcher Shoron Amazes the Global Stage: The World Gets a Unique Research Method](https://dainikswajan.com)
+* **Ajker Paper BD:** [Young Researcher Mahmudul Hasan Shoron on the Global Stage for Mathematical Path Innovation](https://ajkerpaperbd.com)
+* **The World Post 24:** [Young Researcher Mahmudul Hasan Shoron: A Mathematical Pioneer in Intellect and Innovation](https://theworldpost24.com)
+* **Daily Crime BD 24:** [Young Researcher Mahmudul Hasan Shoron: A Mathematical Guide in Merit and Innovation](https://dailycrimebd24.com)
+* **Dainik Brahmaputra Express (Print E-Paper Edition):** [Independent Researcher Mahmudul Hasan Shoron Featured on Front Page (August 19, 2026 Issue)](https://ebrahmaputra.com)
 
 ### ✉️ Enterprise Support & Technical Briefings
 
